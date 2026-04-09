@@ -37,6 +37,11 @@ sample_output.xlsx
 extracted/
 selected/
 plots_results/
+models/
+data/raw/
+data/interim/
+data/processed/
+reports/figures/
 *.pkl
 *.joblib
 *.npz
